@@ -8,6 +8,8 @@ If you like Dagon, support it on [Patreon](https://www.patreon.com/gecko0307) or
 
 > Note: this project is not connected to Dagon engine by Senscape.
 
+> Note for skeptics: Dagon is not a "vibe-coding" project! It was entirely written by hand from scratch.
+
 [![GitHub Actions CI Status](https://github.com/gecko0307/dagon/workflows/CI/badge.svg)](https://github.com/gecko0307/dagon/actions?query=workflow%3ACI)
 [![DUB Package](https://img.shields.io/dub/v/dagon.svg)](https://code.dlang.org/packages/dagon)
 [![DUB Downloads](https://img.shields.io/dub/dt/dagon.svg)](https://code.dlang.org/packages/dagon)
