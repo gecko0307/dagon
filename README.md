@@ -6,9 +6,9 @@ Feature-rich, easy to use, extensible desktop game development framework for [D 
 
 If you like Dagon, support it on [Patreon](https://www.patreon.com/gecko0307) or [Liberapay](https://liberapay.com/gecko0307). You can also make a one-time donation in crypto via [NOWPayments](https://nowpayments.io/donation/gecko0307). I appreciate any support. Thanks in advance!
 
-> Note: this project is not connected to Dagon engine by Senscape.
+**Note**: this project is not connected to Dagon engine by Senscape.
 
-> Note for skeptics: Dagon is not a "vibe-coding" project! It was entirely written by hand from scratch.
+**Note for skeptics**: Dagon is not a "vibe-coded" project! It was entirely written by hand from scratch. While Dagon is not an ideologically motivated anti-AI project, I am very wary of pull requests written entirely with the help of AI. Human-written code will always have higher priority.
 
 [![GitHub Actions CI Status](https://github.com/gecko0307/dagon/workflows/CI/badge.svg)](https://github.com/gecko0307/dagon/actions?query=workflow%3ACI)
 [![DUB Package](https://img.shields.io/dub/v/dagon.svg)](https://code.dlang.org/packages/dagon)
