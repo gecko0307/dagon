@@ -1,5 +1,5 @@
-Dagon 1.10.0 - TBD
-------------------
+Dagon 1.10.0 - 28 Dec, 2026
+---------------------------
 - **Graphics components**
   - Support optional face groups, tangents, per-vertex colors, and second texture coordinates in the `Mesh` class
   - New method `Mesh.generateTangents`
