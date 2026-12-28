@@ -2,6 +2,4 @@
 
 [IQM](http://sauerbraten.org/iqm/) model format loader and renderer.
 
-## Usage
-
-TODO
+**Note:** this extension is deprecated and will be removed in future releases! Use `dagon.resource.iqm` instead.

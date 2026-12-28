@@ -11,7 +11,7 @@ Available extensions:
 * `dagon:assimp` - [Assimp](https://github.com/assimp/assimp) library integration
 * `dagon:exformats` - additional image formats support (WebP, AVIF, TIFF)
 * `dagon:imgui` - immediate mode GUI extension that uses [Dear ImGui](https://github.com/ocornut/imgui) via [i2d-imgui](https://github.com/Inochi2D/i2d-imgui) dynamic binding
-* `dagon:iqm` - [IQM](http://sauerbraten.org/iqm/) model format loader and renderer
+* `dagon:iqm` - [IQM](http://sauerbraten.org/iqm/) model format loader and renderer (deprecated, use `dagon.resource.iqm` instead)
 * `dagon:ktx` - [KTX/KTX2](https://www.khronos.org/ktx/) textures support
 * `dagon:jolt` - rigid body physics simulation extension that uses [Jolt Physics](https://github.com/jrouwe/joltphysics) via [joltc](https://github.com/amerkoleci/joltc) wrapper
 * `dagon:newton` - rigid body physics simulation extension that uses [Newton Dynamics](https://newtondynamics.com/forum/newton.php) library via [bindbc-newton](https://github.com/gecko0307/bindbc-newton) dynamic binding

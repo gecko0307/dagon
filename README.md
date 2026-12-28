@@ -40,7 +40,7 @@ Some extensions and the editor are still in development.
 * Static and animated meshes
 * Built-in primitive shapes: plane, box, sphere, disk, cylinder, cone, capsule, torus
 * Native [glTF 2.0](https://www.khronos.org/gltf/), [OBJ](https://en.wikipedia.org/wiki/Wavefront_.obj_file) and [IQM](https://github.com/lsalzman/iqm) formats support. [FBX](https://en.wikipedia.org/wiki/FBX) and many other model formats support via [Assimp](https://github.com/assimp/assimp) library
-* GPU skinning
+* Skeletal animation, GPU skinning
 * Textures in PNG, JPEG, WebP, AVIF, DDS, KTX, KTX2, HDR, SVG and many other formats
 * Texture compression support: S3TC (DXTn), RGTC, BPTC, [Basis Universal](https://github.com/BinomialLLC/basis_universal). Built-in DXT1, DXT5, RGTC (BC4, BC5) and BPTC compressors. DDS exporter
 * GPU-based texture resizing
@@ -188,7 +188,6 @@ Documentation status:
 * ❌ `dagon.ext.assimp`
 * ❌ `dagon.ext.audio`
 * ❌ `dagon.ext.imgui`
-* ❌ `dagon.ext.iqm`
 * ❌ `dagon.ext.ktx`
 * ❌ `dagon.ext.network`
 * ❌ `dagon.ext.newton`

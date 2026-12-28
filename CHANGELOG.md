@@ -10,6 +10,9 @@ Dagon 1.10.0 - TBD
   - IQM loader is now part of the core engine (`dagon.resource.iqm`) and uses GPU skinning. `Actor` class is gone and replaced by `IQMPose`; legacy CPU skinning is longer available. Frames are now blended as translation, rotation and scale rather than as matrices. IQM meshes now use face groups and bind materials per face group, so `entity.material` doesn't apply to them by default. Set `mesh.renderFacegroups = false` to use single material per mesh
 - **Rendering**
   - New method `RenderPass.shouldRenderMaterial`.
+- **Extensions**
+  - `dagon:iqm`:
+    - `dagon:iqm` is now deprecated, use `dagon.resource.iqm` instead.
 
 Dagon 1.9.1 - 18 Nov, 2026
 --------------------------
