@@ -13,6 +13,8 @@ Dagon 1.10.0 - TBD
 - **Extensions**
   - `dagon:iqm`:
     - `dagon:iqm` is now deprecated, use `dagon.resource.iqm` instead.
+- **Misc**
+  - Dagon now uses dlib 1.8.4.
 
 Dagon 1.9.1 - 18 Nov, 2026
 --------------------------
