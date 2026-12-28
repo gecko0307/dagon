@@ -78,6 +78,7 @@ import dagon.graphics.world;
 import dagon.resource.asset;
 import dagon.resource.obj;
 import dagon.resource.gltf;
+import dagon.resource.iqm;
 import dagon.resource.texture;
 import dagon.resource.material;
 import dagon.resource.text;
@@ -246,6 +247,9 @@ class Scene: EventListener
 
     /// Adds a GLTF mesh asset by filename.
     alias addGLTFAsset = addAssetAs!GLTFAsset;
+
+    /// Adds an IQM model asset by filename.
+    alias addIQMAsset = addAssetAs!IQMAsset;
 
     /// Adds a text asset by filename.
     alias addTextAsset = addAssetAs!TextAsset;

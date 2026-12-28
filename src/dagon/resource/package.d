@@ -31,7 +31,7 @@ DEALINGS IN THE SOFTWARE.
  * Description:
  * The `dagon.resource` package publicly imports an asset manager and all core
  * resource modules, including binary and text assets, texture asset, image decoders,
- * GLTF and OBJ loaders. This package provides a unified interface for loading,
+ * GLTF, IQM and OBJ loaders. This package provides a unified interface for loading,
  * managing, and accessing all types of external resources supported by Dagon.
  *
  * Copyright: Timur Gafarov 2019-2026
@@ -50,6 +50,7 @@ public
     import dagon.resource.font;
     import dagon.resource.gltf;
     import dagon.resource.image;
+    import dagon.resource.iqm;
     import dagon.resource.material;
     import dagon.resource.obj;
     import dagon.resource.scene;

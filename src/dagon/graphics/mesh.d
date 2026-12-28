@@ -558,7 +558,7 @@ class Mesh: Owner, Drawable, TriangleSet
         {
             glEnableVertexAttribArray(VertexAttrib.Bones);
             glBindBuffer(GL_ARRAY_BUFFER, bbo);
-            glVertexAttribPointer(VertexAttrib.Bones, 4, GL_UNSIGNED_INT, GL_FALSE, 0, null);
+            glVertexAttribIPointer(VertexAttrib.Bones, 4, GL_UNSIGNED_INT, 0, null);
         }
 
         if (wbo && useWeights)

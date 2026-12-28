@@ -481,26 +481,6 @@ class GLTFPose: Pose
 }
 
 /**
- * TRS (Translation, Rotation, Scale) structure for joint transforms.
- */
-struct TRS
-{
-    Vector3f translation;
-    Quaternionf rotation;
-    Vector3f scaling;
-}
-
-/**
- * Animation playback mode (loop or once).
- */
-enum PlayMode
-{
-    Loop,
-    Once,
-    OnceAndStop
-}
-
-/**
  * A pose that supports smooth blending between GLTF animations.
  */
 class GLTFBlendedPose: Pose

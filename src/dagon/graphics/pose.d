@@ -43,8 +43,31 @@ DEALINGS IN THE SOFTWARE.
 module dagon.graphics.pose;
 
 import dlib.core.ownership;
+import dlib.math.vector;
 import dlib.math.matrix;
+import dlib.math.quaternion;
+
 import dagon.core.time;
+
+/**
+ * Animation playback mode (loop or once).
+ */
+enum PlayMode
+{
+    Loop,
+    Once,
+    OnceAndStop
+}
+
+/**
+ * TRS (Translation, Rotation, Scale) structure for joint transforms.
+ */
+struct TRS
+{
+    Vector3f translation;
+    Quaternionf rotation;
+    Vector3f scaling;
+}
 
 /**
  * Abstract interface for a skeletal animation pose.
